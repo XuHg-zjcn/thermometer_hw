@@ -1,0 +1,8 @@
+# KiCad
+*.kicad_prl
+fp-info-cache
+*-backups/
+
+# KiCad插件`Gen Manufacture Docs`生成
+gerber/
+*.csv
