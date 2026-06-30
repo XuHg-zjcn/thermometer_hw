@@ -2122,6 +2122,127 @@
 				)
 			)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:Q_NMOS_GSD"
 			(pin_names
 				(offset 0) hide)
@@ -6022,12 +6143,6 @@
 		(uuid "116562b6-1852-41ba-b5dc-80d3079752cf")
 	)
 	(junction
-		(at 64.77 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a86252a-4fcb-4553-9aee-71f092f31572")
-	)
-	(junction
 		(at 142.24 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6110,6 +6225,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44cc2dc3-eb49-4d2f-a600-b890ad139203")
+	)
+	(junction
+		(at 67.31 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46c2dcff-86d0-402b-b45a-d5077942f731")
 	)
 	(junction
 		(at 113.03 49.53)
@@ -6224,6 +6345,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8080b6ad-8933-44cb-8cb2-8999c9ebc3ac")
+	)
+	(junction
+		(at 63.5 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81ef6f21-5dfe-4414-ad2b-48b851ebf860")
 	)
 	(junction
 		(at 101.6 31.75)
@@ -6358,6 +6485,12 @@
 		(uuid "ba514bb1-6ed4-4cd9-97c6-c55538520335")
 	)
 	(junction
+		(at 175.26 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "befb4b59-5b77-43a0-aee2-501ca731b7c8")
+	)
+	(junction
 		(at 167.64 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6416,6 +6549,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e52437c3-8850-40ec-a11a-e137719616a6")
+	)
+	(junction
+		(at 175.26 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e54ef770-9e7d-49d7-a4f8-81f865adc463")
 	)
 	(junction
 		(at 250.19 67.31)
@@ -6578,6 +6717,26 @@
 			(type default)
 		)
 		(uuid "084d8a55-8a41-498e-8acf-c3f9cfa73780")
+	)
+	(wire
+		(pts
+			(xy 55.88 152.4) (xy 55.88 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0852f857-7bdd-463f-8aba-02d3358e32cd")
+	)
+	(wire
+		(pts
+			(xy 67.31 144.78) (xy 67.31 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f2362a-2ab4-44d8-81e8-49ee489531c0")
 	)
 	(wire
 		(pts
@@ -7251,16 +7410,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 152.4) (xy 64.77 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "467c1a4a-02dc-4036-b9cf-252bb06d242f")
-	)
-	(wire
-		(pts
 			(xy 67.31 109.22) (xy 67.31 107.95)
 		)
 		(stroke
@@ -7338,6 +7487,16 @@
 			(type default)
 		)
 		(uuid "4b8521db-d295-4d46-bccf-8d18bf793a23")
+	)
+	(wire
+		(pts
+			(xy 43.18 134.62) (xy 43.18 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e19de16-a901-4058-8ebf-f21fa3ae0a1b")
 	)
 	(wire
 		(pts
@@ -7428,16 +7587,6 @@
 			(type default)
 		)
 		(uuid "552f7691-7787-4bde-a6b2-443254e4db51")
-	)
-	(wire
-		(pts
-			(xy 19.05 162.56) (xy 19.05 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "557c4055-9c66-4bbc-a593-00cd130b899b")
 	)
 	(wire
 		(pts
@@ -7581,7 +7730,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 134.62) (xy 43.18 133.35)
+			(xy 43.18 140.97) (xy 43.18 139.7)
 		)
 		(stroke
 			(width 0)
@@ -7708,16 +7857,6 @@
 			(type default)
 		)
 		(uuid "6e7e0e63-dee2-4771-915b-53350ab3caf1")
-	)
-	(wire
-		(pts
-			(xy 19.05 161.29) (xy 24.13 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ea879a5-8c4d-47cd-b981-a49ae46bdddd")
 	)
 	(wire
 		(pts
@@ -7948,16 +8087,6 @@
 			(type default)
 		)
 		(uuid "7ee1c9ba-c1a4-4856-90ce-71db8eefc288")
-	)
-	(wire
-		(pts
-			(xy 67.31 152.4) (xy 67.31 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f31207b-bf0f-4227-80eb-5a766841684e")
 	)
 	(wire
 		(pts
@@ -8301,6 +8430,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 83.82) (xy 179.07 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bbb8aab-eecf-43dd-94ff-8c96ff3a75fd")
+	)
+	(wire
+		(pts
 			(xy 264.16 77.47) (xy 262.89 77.47)
 		)
 		(stroke
@@ -8448,16 +8587,6 @@
 			(type default)
 		)
 		(uuid "aa2bb5c4-70b4-4249-bc3f-8c00ef35fe65")
-	)
-	(wire
-		(pts
-			(xy 19.05 170.18) (xy 19.05 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa6bbe66-fbfb-4e24-95d3-07483d231058")
 	)
 	(wire
 		(pts
@@ -8791,13 +8920,13 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 171.45) (xy 24.13 171.45)
+			(xy 63.5 144.78) (xy 67.31 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c37d310d-ca15-4bb3-bf77-48c9872e893f")
+		(uuid "c4d12458-476a-44bf-bc27-e1329aa68606")
 	)
 	(wire
 		(pts
@@ -8951,7 +9080,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 151.13) (xy 64.77 152.4)
+			(xy 67.31 143.51) (xy 67.31 144.78)
 		)
 		(stroke
 			(width 0)
@@ -9401,16 +9530,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 152.4) (xy 67.31 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efbd22d5-529c-4791-a66e-afc0daa35bfb")
-	)
-	(wire
-		(pts
 			(xy 139.7 161.29) (xy 139.7 162.56)
 		)
 		(stroke
@@ -9418,6 +9537,16 @@
 			(type default)
 		)
 		(uuid "f1a5e0b9-56f1-4a19-ba16-2b032d2475c8")
+	)
+	(wire
+		(pts
+			(xy 175.26 91.44) (xy 179.07 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1d11721-cff5-4458-b7d6-ca014c61e37f")
 	)
 	(wire
 		(pts
@@ -10735,6 +10864,144 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 59.69 152.4 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1566cb75-cfde-4960-a535-ea84e6102830")
+		(property "Reference" "C5"
+			(at 59.69 146.0965 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 59.69 148.5208 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 55.88 153.3652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 59.69 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1d72a2a-74e0-4701-95b2-dd15cbda5542")
+		)
+		(pin "2"
+			(uuid "dddb012d-a2eb-44d8-8191-1d56d07ec1b3")
+		)
+		(instances
+			(project "thermometer"
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead")
+		(at 63.5 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "174b5c4a-5482-478c-8b1b-457831570cab")
+		(property "Reference" "FB2"
+			(at 66.9036 147.327 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FerriteBead"
+			(at 66.9036 149.7513 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 61.722 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 63.5 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 63.5 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "03e993b5-e353-4aef-abec-0c4df28291ec")
+		)
+		(pin "1"
+			(uuid "98098128-69fc-4571-bb7c-838f7511f2c4")
+		)
+		(instances
+			(project ""
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "FB2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 87.63 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11157,6 +11424,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 179.07 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "22daa085-2276-4f1f-8511-797a6d92d4f5")
+		(property "Reference" "C32"
+			(at 181.991 86.4178 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Small"
+			(at 181.991 88.8421 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 180.0352 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 179.07 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 179.07 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bfb3d141-2137-4b5a-91d7-ff36a18fc910")
+		)
+		(pin "2"
+			(uuid "83a0858d-be7c-4235-a7a7-32c0ba01b62c")
+		)
+		(instances
+			(project "thermometer"
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 170.18 82.55 0)
 		(unit 1)
@@ -11500,6 +11837,72 @@
 			(project ""
 				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34cafd12-78ff-41b1-8e6a-f5fd27f4d511")
+		(property "Reference" "#PWR4"
+			(at 55.88 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 158.1134 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f9400917-9343-4f9f-9986-17ee3eac9f80")
+		)
+		(instances
+			(project "thermometer"
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "#PWR4")
 					(unit 1)
 				)
 			)
@@ -12652,6 +13055,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 43.18 137.16 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53bbc691-6f7a-4606-a3c5-98e2df2bff5d")
+		(property "Reference" "NT1"
+			(at 43.942 135.9478 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 43.942 138.3721 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 43.18 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 43.18 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c2e75a5c-4209-4810-9080-bbe172f5526d")
+		)
+		(pin "1"
+			(uuid "17b8deab-74a1-4a83-9015-46368ac5ca8e")
+		)
+		(instances
+			(project ""
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "NT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 250.19 157.48 0)
 		(unit 1)
@@ -13040,76 +13513,6 @@
 			(project ""
 				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
 					(reference "#PWR0106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 19.05 166.37 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60d2792d-dfcb-43ee-b312-f47e132512d5")
-		(property "Reference" "C5"
-			(at 21.971 165.5353 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 21.971 168.0722 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 18.0848 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 19.05 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 19.05 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f4a1fe12-0958-445f-ae2b-74ce3f2a13e9")
-		)
-		(pin "2"
-			(uuid "797a4914-30dd-4d3f-b50e-59aa23687594")
-		)
-		(instances
-			(project ""
-				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
-					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -13939,7 +14342,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 64.77 151.13 0)
+		(at 67.31 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13948,7 +14351,7 @@
 		(fields_autoplaced yes)
 		(uuid "79856504-c2d7-4e3e-a7ac-fe5cfb8cd96a")
 		(property "Reference" "#PWR0108"
-			(at 64.77 154.94 0)
+			(at 67.31 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13957,7 +14360,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 64.77 147.5542 0)
+			(at 67.31 139.9342 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13965,7 +14368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 151.13 0)
+			(at 67.31 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13974,7 +14377,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 151.13 0)
+			(at 67.31 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13983,7 +14386,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 151.13 0)
+			(at 67.31 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17430,7 +17833,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 134.62 0)
+		(at 43.18 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17439,7 +17842,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6a785fd-f744-4b45-8e2b-4cd9b4d8c18d")
 		(property "Reference" "#PWR0103"
-			(at 43.18 140.97 0)
+			(at 43.18 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17448,7 +17851,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 139.0634 0)
+			(at 43.18 145.4134 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17456,7 +17859,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 134.62 0)
+			(at 43.18 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17465,7 +17868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 134.62 0)
+			(at 43.18 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17474,7 +17877,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 43.18 134.62 0)
+			(at 43.18 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
