@@ -712,6 +712,169 @@
 				)
 			)
 		)
+		(symbol "D_1"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_1_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:Battery_Cell"
 			(pin_numbers hide)
 			(pin_names
@@ -6233,6 +6396,12 @@
 		(uuid "46c2dcff-86d0-402b-b45a-d5077942f731")
 	)
 	(junction
+		(at 134.62 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b095fd5-e742-4057-84b2-bc63b4b37d30")
+	)
+	(junction
 		(at 113.03 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6700,6 +6869,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 67.31) (xy 134.62 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06932b2b-a626-4ab9-9ed7-33c558f76c17")
+	)
+	(wire
+		(pts
 			(xy 80.01 158.75) (xy 78.74 158.75)
 		)
 		(stroke
@@ -6817,6 +6996,16 @@
 			(type default)
 		)
 		(uuid "0f180197-c133-49d0-a666-7fd6e660b014")
+	)
+	(wire
+		(pts
+			(xy 134.62 93.98) (xy 134.62 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "103c0e45-85f3-4f38-bac9-c64d02bad61b")
 	)
 	(wire
 		(pts
@@ -7600,6 +7789,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 76.2) (xy 134.62 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5785c992-1991-4296-88c5-c59a4a8d6a5a")
+	)
+	(wire
+		(pts
 			(xy 24.13 161.29) (xy 24.13 160.02)
 		)
 		(stroke
@@ -8057,6 +8256,16 @@
 			(type default)
 		)
 		(uuid "7c7ed082-aad1-4019-af63-289a61906c0e")
+	)
+	(wire
+		(pts
+			(xy 134.62 85.09) (xy 137.16 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c907571-0cc4-43df-80a2-5f3b31071952")
 	)
 	(wire
 		(pts
@@ -10259,25 +10468,25 @@
 		(fields_autoplaced yes)
 		(uuid "0510e190-733d-4d88-8b80-e3a747cc135d")
 		(property "Reference" "C3"
-			(at 23.241 100.7653 0)
+			(at 20.32 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "C"
-			(at 23.241 103.3022 0)
+			(at 20.32 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 21.2852 105.41 0)
+			(at 20.32 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10295,33 +10504,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 20.32 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 20.32 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C3"
-			(at 20.32 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C"
 			(at 20.32 101.6 0)
 			(effects
 				(font
@@ -10426,33 +10608,6 @@
 		(fields_autoplaced yes)
 		(uuid "0c464223-4cd9-41aa-a4e1-fa0b16873989")
 		(property "Reference" "C11"
-			(at 150.241 43.6153 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 150.241 46.1522 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 148.2852 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 147.32 44.45 0)
 			(effects
 				(font
@@ -10461,7 +10616,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "C"
 			(at 147.32 44.45 0)
 			(effects
 				(font
@@ -10479,7 +10634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "C11"
+		(property "Datasheet" "~"
 			(at 147.32 44.45 0)
 			(effects
 				(font
@@ -10488,7 +10643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "C"
+		(property "Description" ""
 			(at 147.32 44.45 0)
 			(effects
 				(font
@@ -11011,25 +11166,25 @@
 		(fields_autoplaced yes)
 		(uuid "17a94758-4c4a-40b6-9393-34d55c3e1c3c")
 		(property "Reference" "C10"
-			(at 90.551 39.8053 0)
+			(at 87.63 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "C"
-			(at 90.551 42.3422 0)
+			(at 87.63 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 88.5952 44.45 0)
+		(property "Footprint" ""
+			(at 87.63 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11055,33 +11210,6 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
-			(at 87.63 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C10"
-			(at 87.63 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C"
-			(at 87.63 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "1"
 			(uuid "e08e6950-2b3b-487c-9919-13430dae613d")
 		)
@@ -11092,6 +11220,72 @@
 			(project ""
 				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 134.62 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ab6b247-60e4-4855-afb8-a8c13b903f8f")
+		(property "Reference" "#PWR5"
+			(at 134.62 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.62 98.4234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d290059-8620-46a6-b52e-1d10b7258bdb")
+		)
+		(instances
+			(project "thermometer"
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "#PWR5")
 					(unit 1)
 				)
 			)
@@ -11244,49 +11438,6 @@
 		(fields_autoplaced yes)
 		(uuid "214c6b80-031f-4d41-a5de-362e5394b316")
 		(property "Reference" "R9"
-			(at 60.96 104.5042 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 60.96 107.0411 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 60.96 110.998 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 60.96 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "R9"
 			(at 60.96 109.22 0)
 			(effects
 				(font
@@ -11305,6 +11456,24 @@
 			)
 		)
 		(property "Footprint" ""
+			(at 60.96 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
 			(at 60.96 109.22 0)
 			(effects
 				(font
@@ -11339,19 +11508,21 @@
 		(fields_autoplaced yes)
 		(uuid "22491d2b-d6d8-4e0b-a0af-aeea6bd7f08d")
 		(property "Reference" "C28"
-			(at 109.2263 93.7981 90)
+			(at 109.22 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "C_Small"
-			(at 109.2263 96.335 90)
+			(at 109.22 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
@@ -11373,33 +11544,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C28"
-			(at 109.22 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C_Small"
-			(at 109.22 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 109.22 99.06 0)
 			(effects
 				(font
@@ -11696,6 +11840,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 134.62 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bc7f8d3-4634-4331-bb88-b7e7cd577972")
+		(property "Reference" "C33"
+			(at 137.541 87.6878 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 137.541 90.1121 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 135.5852 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 134.62 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "df97cb3f-316f-4122-bcb5-391ad0fbb388")
+		)
+		(pin "1"
+			(uuid "493015bc-ca32-425d-914a-4950a2ee9f03")
+		)
+		(instances
+			(project ""
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:LM321")
 		(at 31.75 100.33 0)
 		(unit 1)
@@ -11767,6 +11981,76 @@
 			(project ""
 				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31c8697b-994c-4c03-90c1-da6e1c68a2b2")
+		(property "Reference" "R20"
+			(at 136.398 80.0678 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 136.398 82.4921 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.842 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 134.62 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d3cce290-749f-432f-9d78-f0b5a21b53b7")
+		)
+		(pin "1"
+			(uuid "cf0fedf3-23bb-44f8-ab08-71e3e8c7b8ba")
+		)
+		(instances
+			(project ""
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -11989,21 +12273,21 @@
 		(fields_autoplaced yes)
 		(uuid "37108f42-6920-4879-92ea-c05035c5e219")
 		(property "Reference" "U5"
-			(at 68.6944 152.561 0)
+			(at 64.77 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "BH45B1225_SOP16"
-			(at 68.6944 155.0979 0)
+			(at 64.77 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Package_SO:SOP-16_3.9x9.9mm_P1.27mm"
@@ -12025,24 +12309,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "U5"
-			(at 64.77 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "BH45B1225_SOP16"
 			(at 64.77 165.1 0)
 			(effects
 				(font
@@ -12596,33 +12862,6 @@
 		(dnp no)
 		(uuid "4b0f6eba-ed08-4b40-892e-f35303d42654")
 		(property "Reference" "TH1"
-			(at 47.7012 109.6553 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Thermistor_PTC_4Wire_Shielded"
-			(at 47.7012 110.9222 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pads:RTD_4Pin_Shielded_Inv"
-			(at 43.18 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 43.18 110.49 0)
 			(effects
 				(font
@@ -12631,7 +12870,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "Thermistor_PTC_4Wire_Shielded"
 			(at 43.18 110.49 0)
 			(effects
 				(font
@@ -12649,7 +12888,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "TH1"
+		(property "Datasheet" "~"
 			(at 43.18 110.49 0)
 			(effects
 				(font
@@ -12658,7 +12897,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "Thermistor_PTC_4Wire_Shielded"
+		(property "Description" ""
 			(at 43.18 110.49 0)
 			(effects
 				(font
@@ -12838,19 +13077,21 @@
 		(fields_autoplaced yes)
 		(uuid "50600aba-68f5-4d8f-9b43-8ea501deec44")
 		(property "Reference" "D1"
-			(at 99.3775 33.5112 0)
+			(at 97.79 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "LED"
-			(at 99.3775 36.0481 0)
+			(at 97.79 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
@@ -12872,33 +13113,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 97.79 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 97.79 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "D1"
-			(at 97.79 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "LED"
 			(at 97.79 39.37 0)
 			(effects
 				(font
@@ -13191,6 +13405,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+BATT")
+		(at 134.62 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ba2bf29-e691-4355-b119-cd97be5ee86c")
+		(property "Reference" "#PWR6"
+			(at 134.62 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 134.62 63.7342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81def4a6-c454-4024-b1a2-9a42fcb53fc4")
+		)
+		(instances
+			(project "thermometer"
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "#PWR6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 97.79 35.56 90)
 		(unit 1)
@@ -13269,25 +13549,25 @@
 		(fields_autoplaced yes)
 		(uuid "5f1d0ca4-40dc-4a62-99d3-371194ec5d70")
 		(property "Reference" "C9"
-			(at 85.471 38.9163 0)
+			(at 82.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "C_Polarized"
-			(at 85.471 41.4532 0)
+			(at 82.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I"
-			(at 83.5152 44.45 0)
+			(at 82.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13305,33 +13585,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 82.55 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C9"
-			(at 82.55 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C_Polarized"
-			(at 82.55 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I"
 			(at 82.55 40.64 0)
 			(effects
 				(font
@@ -13366,33 +13619,6 @@
 		(fields_autoplaced yes)
 		(uuid "5f2209bc-5d10-43da-a61f-3ea026088e9d")
 		(property "Reference" "C27"
-			(at 155.321 43.6153 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 155.321 46.1522 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 153.3652 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 152.4 44.45 0)
 			(effects
 				(font
@@ -13401,7 +13627,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "C"
 			(at 152.4 44.45 0)
 			(effects
 				(font
@@ -13419,7 +13645,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "C11"
+		(property "Datasheet" "~"
 			(at 152.4 44.45 0)
 			(effects
 				(font
@@ -13428,7 +13654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "C"
+		(property "Description" ""
 			(at 152.4 44.45 0)
 			(effects
 				(font
@@ -14700,33 +14926,6 @@
 		(fields_autoplaced yes)
 		(uuid "8b9483d3-91ec-4c00-adc6-6db3ea22cd2a")
 		(property "Reference" "SW1"
-			(at 217.043 23.2953 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 217.043 25.8322 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
-			(at 210.82 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 215.9 24.13 0)
 			(effects
 				(font
@@ -14735,7 +14934,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "SW_Push"
 			(at 215.9 24.13 0)
 			(effects
 				(font
@@ -14753,7 +14952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "SW?"
+		(property "Datasheet" "~"
 			(at 215.9 24.13 0)
 			(effects
 				(font
@@ -14762,7 +14961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Description" ""
 			(at 215.9 24.13 0)
 			(effects
 				(font
@@ -14797,19 +14996,21 @@
 		(fields_autoplaced yes)
 		(uuid "8e4eb564-e321-49f5-9ecc-e12562304111")
 		(property "Reference" "Y1"
-			(at 128.2889 97.7733 90)
+			(at 115.57 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "Crystal_GND24_Small"
-			(at 128.2889 100.3102 90)
+			(at 115.57 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
@@ -14831,33 +15032,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-			(at 115.57 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "Y1"
-			(at 115.57 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "Crystal_GND24_Small"
 			(at 115.57 101.6 0)
 			(effects
 				(font
@@ -15239,31 +15413,6 @@
 		(fields_autoplaced yes)
 		(uuid "9c6af014-7e52-4b1b-868f-ffea7c144c5e")
 		(property "Reference" "FB1"
-			(at 74.8792 27.9486 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FerriteBead"
-			(at 74.8792 30.4855 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 74.93 36.068 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 74.93 34.29 0)
 			(effects
 				(font
@@ -15272,7 +15421,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "FerriteBead"
 			(at 74.93 34.29 0)
 			(effects
 				(font
@@ -15290,7 +15439,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "FB2"
+		(property "Datasheet" "~"
 			(at 74.93 34.29 0)
 			(effects
 				(font
@@ -15299,7 +15448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "FerriteBead"
+		(property "Description" ""
 			(at 74.93 34.29 0)
 			(effects
 				(font
@@ -15334,21 +15483,21 @@
 		(fields_autoplaced yes)
 		(uuid "9dfe5ef5-b395-4313-91ab-9ab0f6daa8e2")
 		(property "Reference" "Y2"
-			(at 117.729 110.9253 90)
+			(at 115.57 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(hide yes)
 			)
 		)
 		(property "Value" "Crystal_Small"
-			(at 117.729 113.4622 90)
+			(at 115.57 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
@@ -15370,33 +15519,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
-			(at 115.57 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "Y2"
-			(at 115.57 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "Crystal_Small"
 			(at 115.57 111.76 0)
 			(effects
 				(font
@@ -15563,25 +15685,25 @@
 		(fields_autoplaced yes)
 		(uuid "a3865966-1474-4876-ba78-b1878d23fa5c")
 		(property "Reference" "R8"
-			(at 102.108 44.8853 0)
+			(at 100.33 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "R"
-			(at 102.108 47.4222 0)
+			(at 100.33 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 98.552 45.72 90)
+			(at 100.33 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15599,33 +15721,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.33 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "R8"
-			(at 100.33 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "R"
 			(at 100.33 45.72 0)
 			(effects
 				(font
@@ -15660,24 +15755,24 @@
 		(fields_autoplaced yes)
 		(uuid "a4194578-88a9-4fae-9d89-cdfc29f51320")
 		(property "Reference" "C18"
-			(at 74.7141 100.7716 0)
+			(at 72.39 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Value" "100pF"
-			(at 74.7141 103.3085 0)
+		(property "Value" "C_Small"
+			(at 72.39 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" ""
 			(at 72.39 101.6 0)
 			(effects
 				(font
@@ -15696,33 +15791,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C18"
-			(at 72.39 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C_Small"
 			(at 72.39 101.6 0)
 			(effects
 				(font
@@ -16384,25 +16452,25 @@
 		(fields_autoplaced yes)
 		(uuid "c3a82b17-6af5-4a60-bbfa-abff0b73bb43")
 		(property "Reference" "R12"
-			(at 217.678 34.7253 0)
+			(at 215.9 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "R"
-			(at 217.678 37.2622 0)
+			(at 215.9 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 214.122 35.56 90)
+			(at 215.9 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16420,33 +16488,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "R?"
-			(at 215.9 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "R"
-			(at 215.9 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 215.9 35.56 0)
 			(effects
 				(font
@@ -16759,33 +16800,6 @@
 		(fields_autoplaced yes)
 		(uuid "c98bdc82-861d-4529-82c0-8be1db525932")
 		(property "Reference" "C17"
-			(at 188.341 43.6153 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 188.341 46.1522 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 186.3852 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
 			(at 185.42 44.45 0)
 			(effects
 				(font
@@ -16794,7 +16808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Value" "C"
 			(at 185.42 44.45 0)
 			(effects
 				(font
@@ -16812,7 +16826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Reference" "C17"
+		(property "Datasheet" "~"
 			(at 185.42 44.45 0)
 			(effects
 				(font
@@ -16821,7 +16835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "C"
+		(property "Description" ""
 			(at 185.42 44.45 0)
 			(effects
 				(font
@@ -16856,24 +16870,24 @@
 		(fields_autoplaced yes)
 		(uuid "cab093f3-7f9f-473f-b5ab-478685d522aa")
 		(property "Reference" "C16"
-			(at 181.3941 44.8916 0)
+			(at 179.07 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "C_Small"
-			(at 181.3941 47.4285 0)
+			(at 179.07 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" ""
 			(at 179.07 45.72 0)
 			(effects
 				(font
@@ -16892,33 +16906,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "C16"
-			(at 179.07 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "C_Small"
 			(at 179.07 45.72 0)
 			(effects
 				(font
@@ -17974,25 +17961,25 @@
 		(fields_autoplaced yes)
 		(uuid "eb69de4f-73e8-4c39-908d-dfeca7d83923")
 		(property "Reference" "R17"
-			(at 217.678 13.1353 0)
+			(at 215.9 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "R"
-			(at 217.678 15.6722 0)
+			(at 215.9 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 214.122 13.97 90)
+			(at 215.9 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18010,33 +17997,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reference" "R?"
-			(at 215.9 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "R"
-			(at 215.9 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 215.9 13.97 0)
 			(effects
 				(font
@@ -18389,6 +18349,95 @@
 			(project ""
 				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
 					(reference "#PWR0126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "D_1")
+		(lib_id "Device:D")
+		(at 134.62 72.39 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3c9bc8e-8509-46c7-a6b4-97a549e78df6")
+		(property "Reference" "D3"
+			(at 136.652 71.1778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 136.652 73.6021 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 134.62 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 134.62 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 134.62 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 134.62 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 134.62 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "02a638e0-58c9-4ed1-8bc0-6249034d87ca")
+		)
+		(pin "1"
+			(uuid "eafeb789-12d7-44ca-9abb-c7032dcbdcf9")
+		)
+		(instances
+			(project ""
+				(path "/c8a3eeeb-818a-4f7d-93ee-d7a2e7ca2662"
+					(reference "D3")
 					(unit 1)
 				)
 			)
